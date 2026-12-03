@@ -38,15 +38,13 @@ sections:
       title: 'My Research'
       subtitle: ''
       text: |-
-        My research focuses on Hawaiian Lepidoptera, one of the most diverse yet least-studied parts of the islands' native fauna. My work spans three connected areas:
+        My research focuses primarily on Hawaiian Lepidoptera, one of the most diverse yet least-studied parts of the islands’ native fauna. Though I’m primarily a moth guy, I’m excited to learn about any and all areas of natural history. I’m always glad to hear from collaborators, land managers, and fellow bug nerds. Please reach out!
 
-        **Discovering and describing diversity.** Many Hawaiian moths remain undescribed. Using morphology, DNA barcoding, and phylogenetics, I have described seven new genera and over 50 new species, most of them leaf-roller moths (Tortricidae), and I study how these lineages have diversified in host-plant use across the islands.
+        **Discovering and describing diversity.** Upwards of 50% of Hawaiian moths remain undescribed, and we can’t protect what we don’t know exists. Using morphology, DNA barcoding, and genome-scale phylogenetics, I study how various moth lineages have diversified and evolved highly specialized host-plant relationships across the islands.
 
-        **Documenting decline and extinction.** Many native moths are known only from a handful of specimens collected a century ago. By revisiting historical localities and synthesizing museum and field records, I track which species have been rediscovered and which are likely lost, building the baseline needed for conservation assessments.
+        **Documenting declines and extinction.** Many native moths are known only from a handful of specimens collected over a century ago. By revisiting historical localities and combining both museum and modern field records, I track which species are still around, which ones are most vulnerable, and which are likely gone for good – a vital baseline needed for all future conservation work.
 
         **Protecting agriculture and native ecosystems.** I develop identification tools for invasive and agricultural pests, including USDA identification resources for pest Tortricidae and Hawaiian Noctuidae, and I publish annual reports of newly introduced Lepidoptera in Hawaiʻi.
-
-        I'm always glad to hear from collaborators, land managers, and fellow naturalists. Please reach out!
     design:
       columns: '1'
   - block: collection
