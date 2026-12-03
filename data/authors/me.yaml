@@ -54,26 +54,22 @@ interests:
   - Invasive Species Diagnostics & Biosecurity
 
 education:
-  - degree: Ph.D. Entomology (Ecology, Evolutionary Biology & Conservation)
+  - degree: Ph.D. Entomology
+    subtitle: Specialization in Ecology, Evolutionary Biology & Conservation
     institution: University of Hawaiʻi at Mānoa
-    start: 2020-08-01
-    end: 2027-05-31
+    year: 2020–2027 (expected)
     summary: |
-      Expected May 2027. Dissertation: "Taxonomy, systematics, and conservation
-      of Hawaiian Tortricidae." Described seven new genera and over 50 species
-      of native Hawaiian Lepidoptera; developed DNA barcode reference libraries
-      and diagnostic tools for native and invasive Lepidoptera.
+      Dissertation: *Taxonomy, systematics, and conservation of Hawaiian
+      Tortricidae.*
   - degree: M.Sc. Entomology
     institution: Cornell University
-    start: 2018-06-01
-    end: 2020-05-31
+    year: 2018–2020
     summary: |
-      Thesis: "A taxonomic revision of the Archipini of the Caribbean
-      (Lepidoptera: Tortricidae)."
+      Thesis: *A taxonomic revision of the Archipini of the Caribbean
+      (Lepidoptera: Tortricidae).*
   - degree: B.Sc. Biology
     institution: Davidson College
-    start: 2014-08-01
-    end: 2018-05-31
+    year: 2014–2018
 
 experience:
   - role: Curator of Lepidoptera (Graduate)
