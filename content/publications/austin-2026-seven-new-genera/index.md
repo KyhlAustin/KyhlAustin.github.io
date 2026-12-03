@@ -17,23 +17,25 @@ publication:
 peer_reviewed: true
 open_access: false
 
-# Paste the paper's official abstract here if you like (keep it on one line, inside the quotes).
-abstract: "We describe seven new endemic genera of Hawaiian Archipini (Tortricidae): Iliahia, Nomewaimea, Kumakena, Limua, Paalua, Aipoola, and Maneapakele. Ten new species are described, eleven species are transferred to the new genera, and Iliahia santalata is reinstated as a valid species. Most species are single-island endemics associated with native host plants such as ʻiliahi (Santalum), māmaki, kōpiko, and pāpala kēpau. We assess the conservation status of every species treated, several of which are likely extinct or threatened, and provide a key to the Hawaiian genera of Tortricidae."
-
-summary: "Seven new genera and ten new species of endemic Hawaiian leaf-roller moths, with conservation assessments for every species."
-
-tags:
-- Taxonomy
-- Tortricidae
-- Hawaiian Lepidoptera
-
-featured: true
-
-links:
-  - type: custom
-    label: Journal Page
-    url: https://doi.org/10.11646/zootaxa.5757.3.1
-
-projects: []
-slides: ""
----
+abstract: |
+  Seven new endemic genera and ten new species of Tortricidae are described from
+  the Hawaiian Islands; all are assigned to Archipini (Tortricinae). A further
+  eleven new combinations and one restored status are proposed. *Iliahia*,
+  **gen. nov.** (type species: *Capua flavopicta* Walsingham), is described for
+  six species which feed on the foliage of ʻiliahi (*Santalum* spp.; Santalaceae):
+  *Iliahia flavocincta* (Walsingham), **comb. nov.**, *Iliahia flavopicta*
+  (Walsingham), **comb. nov.**, *Iliahia lilinoe*, **sp. nov.**, *Iliahia pahulu*,
+  **sp. nov.**, *Iliahia santalata* (Swezey), **comb. nov.**, **reinst. stat.**,
+  and *Iliahia xanthogona* (Walsingham), **comb. nov.**; *Nomewaimea*,
+  **gen. nov.** (type species: *Epagoge infaustana* Walsingham), is described for
+  four species which feed on the leaves, shoots, and stems of ōpuhe
+  (*Touchardia sandwicensis*; Urticaceae) and māmaki (*Pipturus* spp.;
+  Urticaceae): *Nomewaimea alaea*, **sp. nov.**, *Nomewaimea kupenuia*,
+  **sp. nov.**, *Nomewaimea infaustana* (Walsingham), **comb. nov.**, and
+  *Nomewaimea urerana* (Swezey), **comb. nov.**; *Kumakena*, **gen. nov.** (type
+  species: *Capua cassia* Swezey), is described for *Kumakena cassia* (Swezey),
+  **comb. nov.**, which feeds on the leaves of kolomona (*Senna gaudichaudii*;
+  Fabaceae); *Limua*, **gen. nov.** (type species: *Archips lichenoides*
+  Walsingham), is described for four species which feed on the leaves of olopua
+  (*Notelaea sandwicensis*; Oleaceae) and kōpiko (*Psychotria* spp.; Rubiaceae):
+  *Limua fuscoviridis* (Walsingham), **comb. nov.**, *Limua
