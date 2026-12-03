@@ -7,8 +7,8 @@ type: landing
 sections:
   - block: collection
     content:
-      title: Selected Projects
-      text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
+      title: Current Projects
+      text: My ongoing research focuses on the discovery, evolution, and conservation of Hawaiian moths as well as identification of non-native Lepidoptera in Hawaiʻi.
       filters:
         folders:
           - projects
