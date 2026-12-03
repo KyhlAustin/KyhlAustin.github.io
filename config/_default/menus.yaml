@@ -16,6 +16,9 @@ main:
   - name: Experience
     url: experience/
     weight: 20
+  - name: Field Work
+    url: fieldwork/
+    weight: 25
   - name: Projects
     url: projects/
     weight: 30
