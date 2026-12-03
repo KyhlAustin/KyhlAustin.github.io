@@ -38,4 +38,39 @@ abstract: |
   Fabaceae); *Limua*, **gen. nov.** (type species: *Archips lichenoides*
   Walsingham), is described for four species which feed on the leaves of olopua
   (*Notelaea sandwicensis*; Oleaceae) and kōpiko (*Psychotria* spp.; Rubiaceae):
-  *Limua fuscoviridis* (Walsingham), **comb. nov.**, *Limua
+  *Limua fuscoviridis* (Walsingham), **comb. nov.**, *Limua lichenoides*
+  (Walsingham), **comb. nov.**, *Limua pahole*, **sp. nov.**, and
+  *Limua trochilidanus* (Walsingham), **comb. nov.**; *Paalua*, **gen. nov.**
+  (type species: *Panaphelix asteliana* Swezey), is described for three species
+  which feed on the leaves of paʻiniu (*Astelia* spp.; Asteliaceae):
+  *Paalua asteliana* (Swezey), **comb. nov.**, *Paalua maunaloa*, **sp. nov.**,
+  and *Paalua leleole*, **sp. nov.**; *Aipoola kaumualii*, **gen. nov.**,
+  **sp. nov.**, is described for a new species which feeds on the leaves of poʻolā
+  (*Claoxylon sandwicense*; Euphorbiaceae); and *Maneapakele*, **gen. nov.** (type
+  species: *Maneapakele hapalua* Austin & Rubinoff), is described for two species
+  which feed in the fruits of pāpala kēpau (*Ceodes* spp.; Nyctaginaceae):
+  *Maneapakele hapalua*, **sp. nov.**, and *Maneapakele kahaha*, **sp. nov.**
+  Lectotypes are designated for four species. With the exception of *K. cassia*
+  and possibly *I. pahulu* and *I. santalata*, all species are believed to be
+  single-island endemics. We assess the conservation status for all species
+  treated. All previously described species transferred to these new genera are
+  provided with a new diagnosis in the context of the new species. A generic key
+  to Tortricidae in Hawaiʻi and a species checklist is provided.
+
+summary: "Seven new genera and ten new species of endemic Hawaiian leaf-roller moths, with conservation assessments for every species."
+
+tags:
+- Taxonomy
+- Tortricidae
+- Hawaiian Lepidoptera
+
+featured: true
+
+links:
+  - type: custom
+    label: Journal Page
+    url: https://doi.org/10.11646/zootaxa.5757.3.1
+
+projects: []
+slides: ""
+---
