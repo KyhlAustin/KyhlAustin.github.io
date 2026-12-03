@@ -10,19 +10,23 @@ name:
   pronouns: he/him/his
 role: Ph.D. Candidate in Entomology
 bio: |
-  I am a museum entomologist and systematist specializing in Lepidoptera,
-  especially the economically important leaf-roller moths (Tortricidae), and
-  am a Ph.D. candidate in the Rubinoff Lab at the University of Hawaiʻi at
-  Mānoa. My research combines morphology and genetics to discover, describe,
-  and ultimately better protect Hawaiian insects, with a focus on the
-  evolution of host-plant use and biogeographic patterns in island
-  ecosystems. My main interest at present is documenting species declines
-  and extinctions: tracking rediscoveries and losses, and synthesizing
-  current and historical data to assess the conservation status of Hawaiian
-  moths. I have described seven new genera and over 50 species of native
-  Hawaiian Lepidoptera and developed diagnostic tools for invasive and
-  agricultural pests. I am also highly interested in managing and curating
-  natural history collections.
+  I am an entomologist and systematist specializing in Lepidoptera, especially
+  the economically important family Tortricidae, commonly known as leaf-roller
+  moths. I am currently a Ph.D. candidate in the Rubinoff Lab at the
+  University of Hawaiʻi at Mānoa. My research uses morphology and genetics to
+  discover and describe new species, with the ultimate goal of better
+  documenting and protecting native Hawaiian insects and ecosystems. I am
+  especially interested in the evolution of host-plant associations and
+  biogeographic patterns of diversification in island ecosystems. My main
+  projects at present include documenting species declines and extinctions,
+  and building phylogenies with phylogenomic data (genome assemblies, ortholog
+  recovery, and SNPs) and molecular dating for several native Hawaiian
+  tortricid radiations. In my Ph.D. work so far, I have described seven new
+  genera and over fifty species of native Hawaiian Lepidoptera and developed
+  diagnostic tools for invasive and agricultural pests. I am also highly
+  interested in managing and curating natural history collections. Please feel
+  free to check out my CV below for a full list of my publications (last
+  updated December 3, 2026).
 
 affiliations:
   - name: University of Hawaiʻi at Mānoa
@@ -56,7 +60,7 @@ education:
     end: 2027-05-31
     summary: |
       Expected May 2027. Dissertation: "Taxonomy, systematics, and conservation
-      of Hawaiian Tortricidae." Described seven new genera and 36 new species
+      of Hawaiian Tortricidae." Described seven new genera and over 50 species
       of native Hawaiian Lepidoptera; developed DNA barcode reference libraries
       and diagnostic tools for native and invasive Lepidoptera.
   - degree: M.Sc. Entomology
