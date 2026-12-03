@@ -63,7 +63,7 @@ sections:
       title: Recent Publications
       subtitle: ''
       text: |-
-        **Austin, K.A.**, Rubinoff, D. 2026. Ten new species and a century-old rediscovery: Taxonomic and conservation updates for Hawaiian leaf-roller moths (Lepidoptera: Tortricidae). *Zootaxa*, 5911(3): 301–329.
+        **Austin, K.A.**, Rubinoff, D. 2026. Ten new species and a century-old rediscovery: Taxonomic and conservation updates for Hawaiian leaf-roller moths (Lepidoptera: Tortricidae). *Zootaxa*, 5911(3): 301–329. [https://doi.org/10.11646/zootaxa.5911.3.1](https://doi.org/10.11646/zootaxa.5911.3.1)
 
         **Austin, K.A.**, Rubinoff, D. 2026. The giant, the flightless, and the iridescent: seven new endemic genera of Hawaiian leaf-roller moths (Lepidoptera: Tortricidae). *Zootaxa*, 5757(3): 201–250. [https://doi.org/10.11646/zootaxa.5757.3.1](https://doi.org/10.11646/zootaxa.5757.3.1)
 
