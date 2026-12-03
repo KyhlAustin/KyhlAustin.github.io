@@ -84,6 +84,41 @@ sections:
         **Austin, K.A.**, Gilligan, T.M., Epstein, M.E. 2025. Tortricid ID: Tortricids of agricultural importance to the United States (Lepidoptera: Tortricidae). Identification Technology Program (ITP), USDA/APHIS/PPQ/CPHST, Fort Collins, CO. [https://idtools.net/tools/1069](https://idtools.net/tools/1069)
     design:
       columns: '1'
+  - block: markdown
+    id: talks
+    content:
+      title: Presentations & Workshops
+      subtitle: ''
+      text: |-
+        **Austin, K.A.**, San Jose, M., Doorenweerd, C., Rubinoff, D. “Hawaiʻi’s most overlooked radiation? A molecular phylogeny of the ʻōhiʻa leaf-roller moths (Lepidoptera: Tortricidae: *Eccoptocera*).” 74th Meeting of the Lepidopterists’ Society; June 24–28, 2026; Pittsburgh, PA.
+
+        **Co-Instructor** (with Dr. Camiel Doorenweerd): “Hawaiian Moth Identification Workshop.” Pacific Entomological and Botanical Meeting; December 5, 2025; Honolulu, HI.
+
+        **Austin, K.A.**, San Jose, M., Doorenweerd, C., Rubinoff, D. “Hawaiʻi’s most overlooked radiation? A molecular phylogeny of the ʻōhiʻa leaf-roller moths (Lepidoptera: Tortricidae: *Eccoptocera*).” Pacific Entomological and Botanical Meeting; December 3–5, 2025; Honolulu, HI.
+
+        **Austin, K.A.**, Rubinoff, D. “What to do when the baseline is a single specimen: Extinctions and rediscoveries of Hawaiian Lepidoptera.” Entomological Society of America Annual Meeting; November 9–12, 2025; Portland, OR.
+
+        **Austin, K.A.** “Spines, hooks, scales, and pockets: The wonderful, wacky world of moth genitalia.” NerdNite Honolulu; October 7, 2025; Honolulu, HI.
+
+        **Austin, K.A.**, San Jose, M., Doorenweerd, C., Rubinoff, D. “Phylogenetics of *Spheterista* (Tortricidae: Tortricinae: Archipini): leaf-rolling, fruit-feeding, stem-boring, and 100 other ways to make a living in Hawaiian rainforests.” 73rd Meeting of the Lepidopterists’ Society; July 30–August 3, 2025; Sierra Vista, AZ.
+
+        **Austin, K.A.**, Rubinoff, D. “Towards a conservation assessment of the endemic Hawaiian butterflies and moths.” 31st Annual Hawaiʻi Conservation Conference; July 30–August 1, 2024; Honolulu, HI.
+
+        **Austin, K.A.**, Rubinoff, D. “Towards a conservation assessment of the endemic Hawaiian Lepidoptera.” 72nd Meeting of the Lepidopterists’ Society; July 13–18, 2024; Ithaca, NY.
+
+        **Austin, K.A.**, Rubinoff, D. “Tortricidae: the most successful family of terrestrial animal life in Hawaiʻi?” Pacific Entomological and Botanical Meeting; December 6–8, 2023; Honolulu, HI.
+
+        **Austin, K.A.**, Rubinoff, D. “Tortricidae: the most successful family of terrestrial animal life in Hawaiʻi?” 23rd European Congress of Lepidopterology & 11th Forum Herbulot; September 25–29, 2023; Orléans, France.
+
+        **Austin, K.A.** “Extinct or not? Recent rediscoveries of native Hawaiian moths.” Hawaiian Entomological Society Student and Early Career Researcher Symposium; March 11, 2022; Honolulu, HI.
+
+        **Co-Instructor** (with Dr. Jason Dombroskie): “Microlepidoptera: Collection, Preparation, Dissection, Identification, and Natural History.” Eagle Hill Institute; August 4–10, 2019; Steuben, ME.
+
+        **Austin, K.A.**, Dombroskie, J.J. “Systematics and biogeography of Caribbean Archipini (Lepidoptera: Tortricidae).” The Lepidopterists’ Society 68th Annual Meeting; July 9–12, 2019; Davis, CA.
+
+        **Austin, K.A.**, Dombroskie, J.J. “A novel sexual coupling mechanism in *Claduncaria* (Tortricidae: Tortricinae: Archipini).” North American Microlepidopterists’ 4th Annual Meeting; July 8, 2019; San Francisco, CA.
+    design:
+      columns: '1'
   - block: cta-card
     demo: true # Only display this section in the HugoBlox Kit demo site
     content:
