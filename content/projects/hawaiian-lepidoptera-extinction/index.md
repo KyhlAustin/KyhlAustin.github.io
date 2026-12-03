@@ -14,7 +14,7 @@ links:
 
 Many native Hawaiian moths are known only from a handful of specimens collected more than a century ago, and conservation efforts aimed specifically at Hawaiian Lepidoptera are almost non-existent.
 
-In 2024, Daniel Rubinoff and I assessed the conservation status of all 935 described native species, finding that up to 37.9% may already be extinct. I am now refining these estimates by revisiting historical localities, surveying remote habitats, and identifying museum specimens. This work has already led to the rediscovery of several species thought to be lost. The resulting baseline will help prioritize the lineages and habitats most in need of conservation action.
+In 2024, Dan Rubinoff and I assessed the conservation status of all described native Lepidoptera species (935 at that point in time), finding that up to 37.9% may already be extinct. I am now further refining these estimates by revisiting historical localities, surveying new habitats, and identifying museum specimens. This work has already led to the rediscovery of several species thought to be lost. The resulting baseline will help prioritize the lineages and habitats most in need of conservation action.
 
 **Selected publications**
 
