@@ -36,15 +36,24 @@ links:
   - icon: at-symbol
     url: mailto:kaaustin@hawaii.edu
     label: E-mail Me
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=62o--dkAAAAJ
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-0042-0200
+    label: ORCID
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Kyhl-Austin
+    label: ResearchGate
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/kyhl-austin-18529119a/
+    label: LinkedIn
   - icon: brands/github
     url: https://github.com/KyhlAustin
-  # To show these, remove the # from both lines and paste in your real link:
-  # - icon: academicons/google-scholar
-  #   url: https://scholar.google.com/citations?user=YOUR_ID
-  # - icon: academicons/orcid
-  #   url: https://orcid.org/YOUR-ORCID-ID
-  # - icon: brands/linkedin
-  #   url: https://www.linkedin.com/in/YOUR-PROFILE/
+    label: GitHub
+  - icon: brands/instagram
+    url: https://www.instagram.com/kyhlaustin/
+    label: Instagram
 
 interests:
   - Lepidoptera Taxonomy & Systematics
