@@ -64,18 +64,21 @@ education:
     subtitle: Specialization in Ecology, Evolutionary Biology & Conservation
     institution: University of Hawaiʻi at Mānoa
     year: 2020–2027 (expected)
+    end: 2027 (expected)
     summary: |
       Dissertation: “Taxonomy, systematics, and conservation of Hawaiian
       Tortricidae.”
   - degree: M.Sc. Entomology
     institution: Cornell University
     year: 2018–2020
+    end: "2020"
     summary: |
       Thesis: “A taxonomic revision of the Archipini of the Caribbean
       (Lepidoptera: Tortricidae).”
   - degree: B.Sc. Biology
     institution: Davidson College
     year: 2014–2018
+    end: "2018"
 
 experience:
   - role: Curator of Lepidoptera (Graduate)
